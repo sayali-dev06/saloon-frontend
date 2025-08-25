@@ -1,0 +1,106 @@
+<!-- <div class="bg-body-secondary d-flex align-items-center justify-content-center" style="min-height: 100vh; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-md-6 col-lg-5">
+        <div class="card border-0 shadow rounded-4">
+          <div class="card-body p-4">
+            <h3 class="text-center mb-4 fw-bold">Login</h3><hr>
+            <form [formGroup]="login" (ngSubmit)="log()">
+              <div class="mb-3">
+                <label for="email" class="form-label fw-semibold">Email address</label>
+                <input type="email" class="form-control" id="email" placeholder="name@example.com" formControlName="username"  required>
+              </div>
+
+              <div class="mb-3">
+                <label for="password" class="form-label fw-semibold">Password</label>
+                <input type="password" class="form-control" id="password" placeholder="Enter your password" formControlName="password" required>
+              </div>
+
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" id="remember">
+                  <label class="form-check-label fw-normal" for="remember">Remember me</label>
+                </div>
+                <a href="#" class="small text-decoration-none">Forgot password?</a>
+              </div>
+
+              <div class="d-grid">
+                <button type="submit" class="btn btn-primary fw-semibold">Sign In</button>
+              </div>
+            </form>
+
+            <p class="mt-3 text-center text-muted small fw-light">
+              Don't have an account? <a href="#">Register</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div> -->
+
+<!-- 
+<div class="login-wrapper">
+  <div class="login-background">
+    <div class="grid-bg"></div>
+  </div>
+
+  <div class="login-content">
+    <h1 class="brand-name text-center">Saloon Management</h1>
+    <div class="form-container">
+      <form [formGroup]="login" (ngSubmit)="log()">
+        <span class="form-title">Sign in to your account</span>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" formControlName="username" placeholder="Enter your email">
+        </div>
+
+        <div class="form-group">
+          <div class="form-label-row">
+            <label for="password">Password</label>
+
+          </div>
+          <input type="password" id="password" formControlName="password" placeholder="Enter your password">
+        </div>
+
+        <div class="form-check-row">
+          <input type="checkbox" id="remember">
+          <label for="remember">Stay signed in </label>
+        </div>
+
+        <button type="submit" class="btn-login">Continue</button>
+
+        
+      </form>
+    </div>
+  </div>
+</div> -->
+<div class="body">
+  <div class="d-flex justify-content-center align-items-center vh-100">
+    <div class="card login-card p-4" style="width: 100%; max-width: 400px;">
+      <div class="text-center mb-4">
+        <h1 class="brand-logo">Saloon<span style="color: #7d433b;">Management</span></h1><hr>
+        <p class="text-muted">Sign in to start your application</p>
+      </div>
+      <form [formGroup]="login" (ngSubmit)="log()">
+        <div class="mb-3">
+          <label for="email" class="form-label">Email</label>
+          <div class="input-group">
+            <input type="email" class="form-control" id="email" formControlName="username" placeholder="Enter your email">
+            <span class="input-group-text"><i class="bi bi-envelope-fill"></i></span>
+          </div>
+        </div>
+        <div class="mb-3">
+          <label for="password" class="form-label">Password</label>
+          <div class="input-group">
+            <input type="password" class="form-control" id="password" formControlName="password" placeholder="Enter your password">
+            <span class="input-group-text"><i class="bi bi-lock-fill"></i></span>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-dark w-100 mb-2" style="background-color: #7d433b; border-color: #1e3a8a;">Sign In</button>
+        <!-- <a href="#" class="forgot-password d-block text-center">I forgot my password</a> -->
+      </form>
+    </div>
+  </div>
+</div>
